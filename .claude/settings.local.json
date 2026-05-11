@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x /Users/sabahkemalcansu/Desktop/claudeplugin/install.sh /Users/sabahkemalcansu/Desktop/claudeplugin/autostart.sh)",
+      "Bash(bash install.sh)",
+      "Bash(/Users/sabahkemalcansu/Desktop/claudeplugin/.venv/bin/python /Users/sabahkemalcansu/Desktop/claudeplugin/app.py)",
+      "Bash(echo \"App PID: $!\")",
+      "Bash(pkill -f \"dashboard.py\")",
+      "Bash(/Users/sabahkemalcansu/Desktop/claudeplugin/.venv/bin/python /Users/sabahkemalcansu/Desktop/claudeplugin/dashboard.py)",
+      "Bash(rm -rf \"/Applications/Claude Token Stats.app\")",
+      "Bash(open \"/Users/sabahkemalcansu/Desktop/claudeplugin/dist/Claude Token Stats.dmg\")",
+      "Bash(ls -la \"/Volumes/Claude Token Stats 1/Claude Token Stats.app/Contents/MacOS/\")",
+      "Bash(bash \"/Applications/Claude Token Stats.app/Contents/MacOS/launcher\")",
+      "Bash(bash build_dmg.sh)",
+      "Bash(hdiutil detach *)",
+      "Bash(pkill -f \"app.py\")",
+      "Bash(xattr -l \"/Users/sabahkemalcansu/Desktop/claudeplugin/dist/Claude Token Stats.dmg\")",
+      "Bash(hdiutil attach *)",
+      "Bash(hdiutil info *)",
+      "Bash(awk '{print $NF}')",
+      "Bash(chmod +x /Users/sabahkemalcansu/Desktop/claudeplugin/autostart.sh)",
+      "Bash(bash /Users/sabahkemalcansu/Desktop/claudeplugin/autostart.sh)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'Initial release: Claude Token Stats v1.0.0 *)"
+    ]
+  }
+}

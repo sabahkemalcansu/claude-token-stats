@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+dist/
+stats.json
+*.log
+.claude/settings.local.json

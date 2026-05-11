@@ -1,0 +1,13 @@
+{
+  "name": "claude-token-stats",
+  "description": "Track token usage and cost for every Claude Code session. Shows per-prompt stats, model-based pricing, cache usage, and running totals — with a native macOS menu bar app.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sabah Kemal Cansu",
+    "url": "https://github.com/sabahkemalcansu"
+  },
+  "homepage": "https://github.com/sabahkemalcansu/claude-token-stats",
+  "repository": "https://github.com/sabahkemalcansu/claude-token-stats",
+  "license": "MIT",
+  "keywords": ["tokens", "cost", "stats", "usage", "pricing", "menu-bar"]
+}

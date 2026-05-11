@@ -1,0 +1,24 @@
+{
+  "total_input_tokens": 16,
+  "total_output_tokens": 4888,
+  "total_cache_read": 1048810,
+  "total_cache_creation": 18802,
+  "total_cost": 0.45851849999999994,
+  "prompt_count": 12,
+  "last_input_tokens": 3,
+  "last_output_tokens": 837,
+  "last_cache_read": 105443,
+  "last_cache_creation": 2706,
+  "last_cost": 0.0543444,
+  "last_updated": "2026-05-10T02:34:21.296923",
+  "last_model": "claude-sonnet-4-6",
+  "by_model": {
+    "claude-sonnet-4-6": {
+      "prompt_count": 6,
+      "input_tokens": 10,
+      "output_tokens": 4105,
+      "cache_read": 592405,
+      "total_cost": 0.28971525000000004
+    }
+  }
+}
